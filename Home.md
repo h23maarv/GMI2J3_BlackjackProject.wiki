@@ -10,3 +10,7 @@ Files for Azure DevOps:
 ![image](https://github.com/user-attachments/assets/34aca5f5-39c4-46aa-80bc-5b4acdae93c5)
 ![image](https://github.com/user-attachments/assets/2056d1e5-2565-497f-82c4-a384604426c3)
 
+Commits for the project:
+![image](https://github.com/user-attachments/assets/6ad4d63b-ca82-438d-8de0-6101947e8047)
+
+
